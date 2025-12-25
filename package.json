@@ -1,0 +1,31 @@
+{
+  "name": "pulsegen",
+  "version": "1.0.0",
+  "description": "Video Upload, Sensitivity Processing, and Streaming Application",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "concurrently \"npm --prefix backend run test\" \"npm --prefix frontend run test\"",
+    "lint": "concurrently \"npm --prefix backend run lint\" \"npm --prefix frontend run lint\""
+  },
+  "keywords": [
+    "video",
+    "upload",
+    "streaming",
+    "processing",
+    "sensitivity-analysis",
+    "react",
+    "nodejs"
+  ],
+  "author": "Kunal Goyal",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
